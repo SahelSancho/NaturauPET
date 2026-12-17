@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon-badge">
+<rect x="0.5" y="0.5" width="63" height="63" rx="31.5" fill="#F9F7F3"/>
+<rect x="0.5" y="0.5" width="63" height="63" rx="31.5" stroke="#E8E1DD"/>
+<path id="Vector" d="M43.2 18H20.8C19.2536 18 18 20.0893 18 22.6667V41.3333C18 43.9107 19.2536 46 20.8 46H43.2C44.7464 46 46 43.9107 46 41.3333V22.6667C46 20.0893 44.7464 18 43.2 18Z" fill="#756A66"/>
+</g>
+</svg>

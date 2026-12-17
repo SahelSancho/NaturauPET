@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: naturau-pet-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: naturau
+      POSTGRES_PASSWORD: naturau
+      POSTGRES_DB: naturau_pet
+    ports:
+      - "5432:5432"
+    volumes:
+      - naturau_pg_data:/var/lib/postgresql/data
+
+volumes:
+  naturau_pg_data:

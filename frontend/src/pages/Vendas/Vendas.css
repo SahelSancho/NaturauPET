@@ -1,0 +1,1 @@
+.sales-stats{grid-template-columns:repeat(2,1fr)}.order-total{text-align:right;font:800 20px 'Manrope:ExtraBold',sans-serif;color:#56352d;margin-top:18px}@media(max-width:700px){.sales-stats{grid-template-columns:1fr}}

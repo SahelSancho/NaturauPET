@@ -1,0 +1,1 @@
+.report-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.report-value{font:800 32px 'Manrope:ExtraBold',sans-serif;color:#56352d;margin-bottom:8px}.report-grid+.card p{color:#756a66}@media(max-width:800px){.report-grid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.report-grid{grid-template-columns:1fr}}
